@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "targetring",
+  "version": "1.0.0",
+  "name": "Target Ring",
+  "description": "An animated ring around the player you are looking at.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.targetring.TargetRingClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
